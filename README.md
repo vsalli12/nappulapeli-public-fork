@@ -18,5 +18,3 @@ The Android app can be found [here](https://github.com/vsalli12/nappulapeli-app)
 ## About This Repository
 
 This project was designed specifically for a small group of friends, rather than public distribution. The repository is provided primarily as a technical showcase and is not intended as a ready-to-run release.
-
-Built for chaos.
